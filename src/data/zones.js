@@ -1,3 +1,7 @@
+const imagePath = (fileName) =>
+  `${import.meta.env.BASE_URL}images/${fileName}`
+
+
 export const zones = [
   {
     id: 1,
@@ -7,7 +11,7 @@ export const zones = [
     description:
       'Discover tropical fish, vibrant corals and the extraordinary relationships that keep reefs alive.',
     experience: 'Interactive reef discovery',
-    image: '/images/coral-reef.png',
+    image: imagePath('coral-reef.png'),
     imagePosition: 'center',
   },
   {
@@ -18,7 +22,7 @@ export const zones = [
     description:
       'Enter a mysterious world of darkness and meet creatures adapted to extreme ocean conditions.',
     experience: 'Immersive deep-sea tunnel',
-    image: '/images/deep-sea.png',
+    image: imagePath('deep-sea.png'),
     imagePosition: 'center',
   },
   {
@@ -29,7 +33,7 @@ export const zones = [
     description:
       'Explore changing coastal habitats and discover the animals that survive among rocks and waves.',
     experience: 'Hands-on rockpool activity',
-    image: '/images/rockpools.png',
+    image: imagePath('rockpools.png'),
     imagePosition: 'center',
   },
   {
@@ -40,7 +44,7 @@ export const zones = [
     description:
       'Travel through tropical freshwater habitats filled with fascinating fish and rainforest wildlife.',
     experience: 'Rainforest discovery trail',
-    image: '/images/rainforest-river.png',
+    image: imagePath('rainforest-river.png'),
     imagePosition: 'center',
   },
 ]
